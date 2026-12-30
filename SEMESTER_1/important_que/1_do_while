@@ -1,0 +1,10 @@
+do {
+    // code
+} while (condition);
+
+// example :
+int x = 10;
+
+do {
+    System.out.println("Hello");
+} while (x < 5);

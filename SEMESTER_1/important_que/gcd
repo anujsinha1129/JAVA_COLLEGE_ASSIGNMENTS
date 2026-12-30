@@ -1,0 +1,13 @@
+GCD ka simple meaning hai:
+Do numbers ko exactly divide karne wala sabse bada number.
+GCD = Greatest Common Divisor
+Example: 12 and 18
+12 ko divide karne wale numbers:
+1, 2, 3, 4, 6, 12
+18 ko divide karne wale:
+1, 2, 3, 6, 9, 18
+Dono mein common hain:
+1, 2, 3, 6
+Sabse bada common number = 6
+So,
+GCD(12, 18) = 6 ✅

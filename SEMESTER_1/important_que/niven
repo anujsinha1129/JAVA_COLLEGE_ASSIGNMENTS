@@ -1,0 +1,11 @@
+Aisa number jo apne digits ke sum se completely divide ho jaye, woh Niven number hai.
+
+example 18 
+1 + 8 = 9
+
+and now check 
+18 % 9 = 0
+yes true so 18 is niven number 
+
+
+palimdrom wale seh same rehta hai bss usmai sum*10 rehta yaha sirf sum 
